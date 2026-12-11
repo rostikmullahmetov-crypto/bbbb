@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Опрос: заработок с помощью игр в свободное время</title>
+<style>
+  body { font-family: 'Segoe UI', Arial, sans-serif; max-width: 640px; margin: 0 auto; padding: 24px 16px 60px; background:#f6f7fb; color:#1c1e2b; }
+  header { background:#1b2a4a; color:#fff; padding:22px 26px; border-radius:14px; margin-bottom:26px; }
+  header h1 { margin:0 0 6px; font-size:24px; }
+  header p { margin:0; opacity:.9; }
+  .author { margin-top:10px; font-size:14px; opacity:.85; }
+  section { background:#fff; border:1px solid #e3e7f0; border-radius:12px; padding:18px 22px; margin-bottom:22px; }
+  h2 { margin-top:0; font-size:19px; color:#1b2a4a; }
+  form { display:grid; gap:14px; }
+  label { display:block; font-weight:600; margin-bottom:4px; }
+  input, select, textarea { width:100%; padding:10px 12px; border:1px solid #cdd6e4; border-radius:8px; font-size:15px; box-sizing:border-box; }
+  button { background:#1b2a4a; color:#fff; border:none; padding:12px 18px; border-radius:8px; font-size:16px; cursor:pointer; }
+  button:hover { background:#2b4068; }
+  .note { font-size:13px; color:#5a6478; margin-top:8px; }
+  footer { text-align:center; font-size:13px; color:#7a849c; margin-top:30px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Опрос: заработок с помощью игр в свободное время</h1>
+  <p>Исследование для индивидуального проекта (10-11 класс). Заполните форму - результаты придут на почту автора.</p>
+  <div class="author">Создатель опроса: <strong>Муллахметов Ростислав Сергеевич</strong></div>
+</header>
+
+<section>
+  <h2>Форма опроса</h2>
+  <form action="mailto:rostislav.mullakhmetov@example.ru" method="post" enctype="text/plain">
+    <label>Ваш возраст (полных лет)
+      <input type="number" name="vozrast" min="8" max="18" required>
+    </label>
+    <label>В какие игры вы играете?
+      <input type="text" name="igry" placeholder="Minecraft, Standoff 2, Dota 2..." required>
+    </label>
+    <label>Какие жанры вам нравятся?
+      <select name="zhanry">
+        <option>шутер</option><option>королевская битва</option><option>песочница/строительство</option>
+        <option>MOBA</option><option>RPG/открытый мир</option><option>спортивный симулятор</option>
+        <option>головоломка</option><option>стратегия</option>
+      </select>
+    </label>
+    <label>Сколько часов в день вы играете в свободное время?
+      <select name="chasy">
+        <option>меньше 1</option><option>1-2</option><option>2-4</option><option>4-6</option><option>больше 6</option>
+      </select>
+    </label>
+    <label>На каких устройствах играете?
+      <input type="text" name="ustroystva" placeholder="смартфон, ноутбук, консоль..." required>
+    </label>
+    <label>Считаете ли вы тему «заработок с помощью игр» актуальной?
+      <select name="aktualnost">
+        <option>да</option><option>скорее да</option><option>не знаю</option><option>скорее нет</option><option>нет</option>
+      </select>
+    </label>
+    <label>Готовы ли вы зарабатывать на играх (продажа предметов, прокачка)?
+      <select name="gotovnost">
+        <option>да</option><option>скорее да</option><option>не знаю</option><option>скорее нет</option><option>нет</option>
+      </select>
+    </label>
+    <label>Что именно было бы вам интересно? (можно несколько)
+      <textarea name="chto_interesno" rows="3" placeholder="продажа предметов / прокачка персонажей / другое"></textarea>
+    </label>
+    <label>Ваша почта (для получения результатов опроса - по желанию)
+      <input type="email" name="pochta" placeholder="you@mail.ru">
+    </label>
+    <button type="submit">Отправить ответы</button>
+  </form>
+  <p class="note">После нажатия кнопки откроется почтовый клиент - письмо с ответами уйдёт автору опроса.</p>
+</section>
+
+<footer>
+  Создатель опроса: Муллахметов Ростислав Сергеевич. Индивидуальный проект, 10-11 класс.
+</footer>
+</body>
+</html>
